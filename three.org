@@ -1,7 +1,8 @@
-版权声明：本文为博主原创文章，未经博主允许不得转载。
+版权声明：本文为博主原创文章，未经博主允许不得转载。[[http://www.china.com.cn/cppcc/2016-04/29/content_38351681.htm]]
 
 Linux配置定时任务，大家都知道使用crontab这个系统功能，但有时候我们需要区分用户执行，下面就直接说一下2种方法的区别：
 方法1：
 使用命令 crontab -e 然后直接编辑定时脚本。
 ** afafaaga
-**az
+**az[[http://dl2.iteye.com/upload/attachment/0102/7046/bd4ff485-334f-38bf-9e7d-73400bbbff6a.png]]
+|
